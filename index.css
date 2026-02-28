@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #007BFF;
+  --color-brand-red: #DC3545;
+  --color-brand-dark: #1A1A1A;
+  
+  --color-academy-blue: #202a74;
+  --color-academy-red: #b4251a;
+  --color-hero-blue: #2596be;
+  
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
